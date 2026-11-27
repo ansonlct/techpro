@@ -1,5 +1,6 @@
-# TechPro Keyword Registry V3.0 — VERSION 1 兼容版
+# TechPro Keyword Registry V3.1 — VERSION 1 兼容版
 # 2026-11-28 HKT
+# V3.1：所有「外洩」查詢同步保留／新增「外泄」異體字搜尋。
 # UTF-8；每行一條 Google News 查詢；# 為註解；# @group: 為顯示分組。
 # 現有 Parser 上限 100 條／每條 240 字元。程式自行附加 site:，此處不可再加 site:。
 # 本版本整合 keyword.txt (V2.0) 及原 keywords1.txt；保留既有 UI 分組相容性。
@@ -42,11 +43,11 @@ phishing OR "phishing website" OR "phishing campaign" OR "phishing kit" OR "cred
 ("電話卡" OR "SIM卡" OR "實名登記" OR "短訊發送人") (詐騙 OR 盜用 OR 偽冒 OR 洗錢 OR 騎劫)
 
 # @group: 支付／交易／虛擬資產風險
-("支付寶" OR "微信支付" OR "八達通" OR "轉數快" OR "電子錢包" OR "流動支付" OR "電子支付") (騙案 OR 詐騙 OR 盜用 OR 假冒 OR 漏洞 OR 外洩)
+("支付寶" OR "微信支付" OR "八達通" OR "轉數快" OR "電子錢包" OR "流動支付" OR "電子支付") (騙案 OR 詐騙 OR 盜用 OR 假冒 OR 漏洞 OR 外洩 OR 外泄)
 (Alipay OR AlipayHK OR "WeChat Pay" OR PayMe OR "Apple Pay" OR "Google Pay" OR PayPal OR FPS) (scam OR fraud OR phishing OR theft OR breach)
 "可疑交易" OR "異常交易" OR "未授權交易" OR "未經授權交易" OR "不明扣款" OR "未經授權付款" OR "unauthorized transaction" OR "unauthorised transaction" OR "suspicious transaction"
 "信用卡盜用" OR "信用卡盜刷" OR "信用卡騙案" OR "銀行卡盜用" OR "扣賬卡盜用" OR "存款失竊" OR "credit card fraud" OR "card skimming" OR "card-not-present fraud"
-("網上銀行" OR "銀行系統" OR "支付平台" OR "支付系統" OR "儲值支付工具") (入侵 OR 攻擊 OR 騙案 OR 盜用 OR 外洩 OR 癱瘓 OR 漏洞)
+("網上銀行" OR "銀行系統" OR "支付平台" OR "支付系統" OR "儲值支付工具") (入侵 OR 攻擊 OR 騙案 OR 盜用 OR 外洩 OR 外泄 OR 癱瘓 OR 漏洞)
 "payment fraud" OR "mobile payment fraud" OR "digital wallet fraud" OR "online banking fraud" OR "payment gateway breach" OR "bank account takeover" OR "Faster Payment System fraud"
 "洗錢" OR "清洗黑錢" OR "傀儡戶口" OR "傀儡帳戶" OR "人頭帳戶" OR "人頭戶口" OR "犯罪得益" OR "贓款" OR "凍結騙款" OR "money laundering" OR "money mule" OR "stooge account"
 ("銀行戶口" OR "銀行帳戶" OR "地下錢莊" OR "地下銀行") (洗錢 OR 詐騙 OR 凍結 OR 非法匯款)
@@ -62,7 +63,7 @@ phishing OR "phishing website" OR "phishing campaign" OR "phishing kit" OR "cred
 "修補漏洞" OR "漏洞修補" OR "安全修補" OR "修補程式" OR "安全漏洞" OR "系統漏洞" OR "軟件漏洞" OR "零日漏洞" OR "零時差漏洞" OR "零天漏洞" OR CVE
 "漏洞利用" OR "重大漏洞" OR "高危漏洞" OR "遠端程式碼執行" OR "權限提升" OR "驗證繞過" OR "沙盒逃逸" OR "沙盒突破" OR "sandbox escape"
 "zero-day" OR "critical vulnerability" OR "security vulnerability" OR "actively exploited vulnerability" OR "known exploited vulnerability" OR "security patch" OR "remote code execution"
-"憑證外洩" OR "憑證被盜" OR "登入憑證" OR "密碼外洩" OR "帳密外洩" OR "撞庫攻擊" OR "密碼噴灑" OR "API密鑰外洩" OR "MFA繞過"
+"憑證外洩" OR "憑證外泄" OR "憑證被盜" OR "登入憑證" OR "密碼外洩" OR "密碼外泄" OR "帳密外洩" OR "帳密外泄" OR "撞庫攻擊" OR "密碼噴灑" OR "API密鑰外洩" OR "API密鑰外泄" OR "MFA繞過"
 "credential theft" OR "credential stuffing" OR "credential compromise" OR "password spraying" OR "session hijacking" OR "cookie theft" OR "MFA bypass" OR "API key leak"
 
 # @group: 網安｜防護／網安中心／私隱
@@ -71,7 +72,7 @@ phishing OR "phishing website" OR "phishing campaign" OR "phishing kit" OR "cred
 (Fortinet OR FortiGate OR Cisco OR "Palo Alto Networks" OR Ivanti OR SonicWall OR Citrix) (vulnerability OR exploit OR breach)
 "網安中心" OR "網絡安全中心" OR "網絡保安中心" OR "網絡安全營運中心" OR "安全營運中心" OR "安全運營中心" OR "security operations center" OR "security operations centre"
 "網安" OR "網絡安全" OR "網絡保安" OR "資訊保安" OR "網路安全" OR "資訊安全" OR "网络安全" OR cybersecurity OR infosec
-"資料外洩" OR "數據外洩" OR "私隱外洩" OR "資料外泄" OR "數據外泄" OR "資料洩漏" OR "數據泄露" OR "数据泄露" OR "個資外洩" OR "個人資料外洩"
+"資料外洩" OR "數據外洩" OR "私隱外洩" OR "私隱外泄" OR "資料外泄" OR "數據外泄" OR "資料洩漏" OR "數據泄露" OR "数据泄露" OR "個資外洩" OR "個資外泄" OR "個人資料外洩" OR "個人資料外泄"
 ("個人資料" OR "個資" OR "客戶資料" OR "會員資料" OR "病人資料" OR "身份證資料") (外洩 OR 外泄 OR 洩漏 OR 被盜 OR 盜用 OR 販賣)
 "data breach" OR "data leak" OR "data theft" OR "data exfiltration" OR "personal data breach" OR "privacy breach" OR "stolen database" OR doxxing OR "起底"
 "網絡威脅情報" OR "網絡安全預警" OR "網絡安全演習" OR "網絡事故應變" OR "cyber threat intelligence" OR "threat hunting" OR "cyber resilience" OR "cybersecurity advisory"
@@ -85,23 +86,23 @@ DDoS OR "DDoS攻擊" OR "分散式阻斷服務" OR "分散式拒絕服務" OR "�
 
 # @group: 網安｜供應鏈／雲端／關鍵基建／鑑證
 "供應鏈攻擊" OR "軟件供應鏈攻擊" OR "第三方供應商入侵" OR "惡意套件" OR "software supply chain attack" OR "third-party breach" OR "malicious package" OR "dependency compromise"
-"雲端入侵" OR "雲端資料外洩" OR "容器逃逸" OR "API漏洞" OR "API攻擊" OR "API濫用" OR "cloud breach" OR "cloud misconfiguration" OR "container escape" OR "API vulnerability"
+"雲端入侵" OR "雲端資料外洩" OR "雲端資料外泄" OR "容器逃逸" OR "API漏洞" OR "API攻擊" OR "API濫用" OR "cloud breach" OR "cloud misconfiguration" OR "container escape" OR "API vulnerability"
 "DNS劫持" OR "DNS污染" OR "域名劫持" OR "網域劫持" OR "路由劫持" OR "DNS hijacking" OR "DNS tunneling" OR "domain hijacking" OR "subdomain takeover" OR "BGP hijacking"
 "關鍵基礎設施" OR "關鍵基建" OR "重要電腦系統" OR "工業控制系統" OR "工控安全" OR "critical infrastructure cybersecurity" OR "industrial cyberattack" OR "OT security" OR "ICS security"
-("政府網站" OR "醫療系統" OR "交通系統" OR "電力系統" OR "電訊網絡" OR "電腦系統") (網攻 OR 入侵 OR 外洩 OR 癱瘓)
+("政府網站" OR "醫療系統" OR "交通系統" OR "電力系統" OR "電訊網絡" OR "電腦系統") (網攻 OR 入侵 OR 外洩 OR 外泄 OR 癱瘓)
 "數碼鑑證" OR "數碼鑒證" OR "數位鑑識" OR "電腦鑑證" OR "電子證據" OR "digital forensics" OR DFIR OR "incident response" OR "breach investigation"
 "進階持續性威脅" OR "高級持續性威脅" OR "國家級網絡攻擊" OR "網絡間諜" OR "advanced persistent threat" OR "state-sponsored hackers" OR "cyber espionage"
 
 # @group: 平台／社交媒體／AI 安全風險
-("社交媒體" OR "社交平台" OR "即時通訊" OR WhatsApp OR Telegram OR facebook OR instagram OR threads) (騙案 OR 詐騙 OR 假冒 OR 騎劫 OR 盜用 OR 外洩 OR 癱瘓)
+("社交媒體" OR "社交平台" OR "即時通訊" OR WhatsApp OR Telegram OR facebook OR instagram OR threads) (騙案 OR 詐騙 OR 假冒 OR 騎劫 OR 盜用 OR 外洩 OR 外泄 OR 癱瘓)
 (WhatsApp OR Telegram OR Facebook OR Instagram OR "Meta Threads" OR "Signal Messenger" OR Discord OR TikTok) (scam OR fraud OR phishing OR hijacking OR breach OR outage)
-(微信 OR 小紅書 OR 抖音 OR YouTube OR LinkedIn OR Reddit) (騙案 OR 詐騙 OR 騎劫 OR 盜用 OR 外洩)
+(微信 OR 小紅書 OR 抖音 OR YouTube OR LinkedIn OR Reddit) (騙案 OR 詐騙 OR 騎劫 OR 盜用 OR 外洩 OR 外泄)
 "AI詐騙" OR "AI騙案" OR "AI換臉" OR "AI變聲" OR "深度偽造" OR "深偽技術" OR "聲音克隆" OR "語音克隆" OR "假視像會議" OR "AI生成釣魚"
 "deepfake scam" OR "deepfake fraud" OR "voice cloning scam" OR "AI-generated phishing" OR "AI-powered phishing" OR "AI-enabled cybercrime"
 "提示詞注入" OR "提示注入" OR "指令注入" OR "模型越獄" OR "AI越獄" OR "模型投毒" OR "數據投毒" OR "AI代理安全" OR "智能體安全" OR "大型語言模型安全"
 "prompt injection" OR "LLM jailbreak" OR "LLM security" OR "model poisoning" OR "AI agent security" OR "agentic AI security" OR "agentic threat" OR "MCP vulnerability" OR "LLM data leakage"
 (OpenAI OR ChatGPT OR Anthropic OR "Google Gemini" OR DeepSeek OR Copilot) (outage OR breach OR vulnerability OR jailbreak OR compromise)
-(OpenAI OR ChatGPT OR Claude OR Gemini OR DeepSeek OR Grok OR Copilot) (癱瘓 OR 故障 OR 漏洞 OR 入侵 OR 外洩 OR 越獄 OR 網攻 OR 詐騙)
+(OpenAI OR ChatGPT OR Claude OR Gemini OR DeepSeek OR Grok OR Copilot) (癱瘓 OR 故障 OR 漏洞 OR 入侵 OR 外洩 OR 外泄 OR 越獄 OR 網攻 OR 詐騙)
 ("AI coding agent" OR "AI code assistant" OR "Model Context Protocol") (vulnerability OR compromise OR "prompt injection" OR breach)
 (Google OR Gmail OR YouTube OR Microsoft OR AWS OR Azure OR Cloudflare) (outage OR downtime OR breach OR vulnerability)
 
@@ -125,8 +126,8 @@ DDoS OR "DDoS攻擊" OR "分散式阻斷服務" OR "分散式拒絕服務" OR "�
 
 # @group: 廣泛監察補充詞
 HKCERT OR "香港電腦保安事故協調中心" OR "私隱專員公署" OR "個人資料私隱專員公署" OR "數字政策辦公室" OR "保護關鍵基礎設施電腦系統條例"
-("金管局" OR "證監會" OR HKMA OR "香港銀行公會" OR "投委會" OR OFCA OR "通訊事務管理局") (騙案 OR 詐騙 OR 網安 OR 外洩 OR 洗錢 OR 假冒 OR 警告)
-("香港政府" OR "醫管局" OR "入境處" OR "稅務局" OR "香港郵政" OR "水務署" OR "運輸署" OR "智方便") (假冒 OR 騙案 OR 入侵 OR 網攻 OR 外洩)
+("金管局" OR "證監會" OR HKMA OR "香港銀行公會" OR "投委會" OR OFCA OR "通訊事務管理局") (騙案 OR 詐騙 OR 網安 OR 外洩 OR 外泄 OR 洗錢 OR 假冒 OR 警告)
+("香港政府" OR "醫管局" OR "入境處" OR "稅務局" OR "香港郵政" OR "水務署" OR "運輸署" OR "智方便") (假冒 OR 騙案 OR 入侵 OR 網攻 OR 外洩 OR 外泄)
 "可疑投資平台" OR "無牌虛擬資產交易平台" OR "可疑虛擬資產交易平台" OR "網絡安全法例" OR "網絡安全監管" OR "香港網絡安全"
 (CISA OR Mandiant OR CrowdStrike OR ESET OR Sophos OR "Trend Micro" OR "Unit 42") (cyberattack OR malware OR ransomware OR vulnerability OR breach)
 # END
