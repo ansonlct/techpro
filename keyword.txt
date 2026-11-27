@@ -1,798 +1,132 @@
+# TechPro Keyword Registry V3.0 — VERSION 1 兼容版
+# 2026-11-28 HKT
+# UTF-8；每行一條 Google News 查詢；# 為註解；# @group: 為顯示分組。
+# 現有 Parser 上限 100 條／每條 240 字元。程式自行附加 site:，此處不可再加 site:。
+# 本版本整合 keyword.txt (V2.0) 及原 keywords1.txt；保留既有 UI 分組相容性。
+# 原版測試的舊詞彙：facebook / instagram / threads（搜尋不區分大小寫）。
+# 如使用內層版本，loose_search 會拆開查詢，建議在 config.json 關閉（非本檔功能）。
 
-# ============================================================
-# 香港網騙、網安、網罪、支付風險及香港警察新聞監察
-# Cyber Threat & Crime News Intelligence Keywords V2.0
-# Updated: 2026-11-28 HKT
-#
-# 每個非空白、非 # 開頭的行為一個 Google News 搜尋查詢。
-# 每行一個查詢，支援按組別分類。
-# 香港本地新聞優先，兼顧全球網絡威脅情報。
-# 涵蓋繁體中文、簡體中文及英文新聞。
-# 香港警察相關組別保留獨立分類。
-# ============================================================
+# @group: 網騙｜假冒／帳戶騎劫
+"偽冒身份" OR "假冒身份" OR "冒充他人" OR "冒認身份" OR "偽造身份" OR "身份盜用" OR "身份盜竊" OR "冒名詐騙"
+"假冒銀行" OR "假冒政府" OR "假冒警察" OR "假冒官員" OR "假冒公安" OR "假冒公檢法" OR "假冒電訊商" OR "假冒速遞" OR "偽冒客服" OR "假冒客服" OR "假客服" OR "客服騙案"
+"劫持帳戶" OR "帳戶劫持" OR "帳戶騎劫" OR "騎劫帳戶" OR "帳戶被盜" OR "帳號被盜" OR "戶口被盜" OR "帳戶接管" OR "盜用帳戶" OR "社交帳戶騎劫"
+"WhatsApp騎劫" OR "WhatsApp帳戶騎劫" OR "社交帳戶被盜" OR "Facebook帳戶騎劫" OR "Instagram帳戶騎劫" OR "銀行帳戶被盜" OR "網上銀行被盜"
+"驗證碼詐騙" OR "盜取驗證碼" OR "一次性密碼盜用" OR "OTP fraud" OR "OTP theft" OR "account takeover" OR "account hijacking" OR "identity theft" OR "impersonation scam"
+"假冒親友" OR "假冒同事" OR "假冒上司" OR "假冒名人" OR "品牌冒認" OR "品牌盜用" OR "brand impersonation" OR "executive impersonation"
 
-
-# @group: 網騙｜綜合騙案／防騙
-"騙案" OR "詐騙" OR "诈骗" OR "網騙" OR "網絡騙案" OR "網絡詐騙"
-"騙局" OR "騙徒" OR "騙款" OR "受騙" OR "被騙" OR "行騙"
-"防騙" OR "反詐" OR "反詐騙" OR "防詐" OR "防詐騙"
-"詐騙集團" OR "詐騙集團成員" OR "跨境詐騙" OR "跨國詐騙"
-"詐騙手法" OR "新型騙案" OR "新型詐騙" OR "騙案趨勢"
-"詐騙園區" OR "電詐園區" OR "電信詐騙" OR "電訊詐騙"
-("Hong Kong" OR HK) (scam OR fraud OR deception)
-"online scam" OR "online fraud" OR "cyber fraud" OR "digital fraud"
-"scam syndicate" OR "fraud syndicate" OR "scam network" OR "scam centre"
-
-
-# @group: 網騙｜假冒／身份盜用
-"偽冒" OR "假冒" OR "冒充" OR "冒認" OR "冒名"
-"身份盜用" OR "身份盜竊" OR "身分盜用" OR "身份冒認"
-"偽造身份" OR "假身份" OR "虛假身份" OR "偽造證件"
-"假冒警察" OR "假冒警方" OR "假冒公安" OR "假冒官員"
-"假冒公檢法" OR "假冒執法人員" OR "假冒政府部門"
-"假冒銀行" OR "假冒支付平台" OR "假冒金融機構"
-"假冒電訊商" OR "假冒速遞" OR "假冒物流"
-"偽冒客服" OR "假冒客服" OR "假客服" OR "客服騙案"
-"假冒親友" OR "假冒同事" OR "假冒上司" OR "假冒名人"
-"品牌冒認" OR "品牌盜用" OR "冒用商標"
-"身份驗證" (偽造 OR 欺詐 OR 盜用 OR 冒認)
-"identity theft" OR "identity fraud" OR "identity spoofing"
-"brand impersonation" OR "executive impersonation" OR "government impersonation"
-"synthetic identity fraud" OR "impersonation scam"
-
-
-# @group: 網騙｜帳戶騎劫／帳號盜用
-"劫持帳戶" OR "帳戶劫持" OR "帳戶騎劫" OR "騎劫帳戶"
-"帳戶被盜" OR "帳號被盜" OR "賬號被盜" OR "盜取帳戶"
-"盜用帳戶" OR "接管帳戶" OR "帳戶接管" OR "帳戶失竊"
-"社交帳戶騎劫" OR "社交帳戶被盜" OR "社交平台帳戶被盜"
-"銀行帳戶被盜" OR "網上銀行被盜" OR "銀行帳戶騎劫"
-"WhatsApp帳戶騎劫" OR "WhatsApp被盜" OR "WhatsApp騎劫"
-"Facebook帳戶騎劫" OR "Instagram帳戶騎劫"
-"驗證碼" (騙案 OR 詐騙 OR 盜取 OR 騎劫 OR 盜用)
-"一次性密碼" (詐騙 OR 盜用 OR 盜取 OR 攔截)
-"雙重認證" (騙案 OR 盜用 OR 入侵 OR 安全漏洞)
-"登入憑證" (外洩 OR 盜用 OR 失竊)
-"account takeover" OR "account hijacking" OR "account compromise"
-"account theft" OR "stolen account" OR "session hijacking"
-"OTP theft" OR "OTP fraud" OR "OTP scam"
-"session token theft" OR "cookie theft" OR "stolen credentials"
-
+# @group: 網騙｜短訊／電郵／假 APP／網購
+"欺詐短訊" OR "詐騙短訊" OR "釣魚短訊" OR "短訊騙案" OR "欺詐訊息" OR "詐騙訊息" OR "可疑訊息" OR "釣魚訊息" OR smishing
+"欺詐電郵" OR "詐騙電郵" OR "釣魚電郵" OR "釣魚郵件" OR "惡意電郵" OR "惡意附件" OR "商務電郵詐騙" OR "商業電郵詐騙" OR "business email compromise" OR "invoice fraud"
+"電話騙案" OR "電話詐騙" OR "詐騙電話" OR "欺詐電話" OR "電訊詐騙" OR "猜猜我是誰" OR "冒認來電" OR vishing OR "scam call" OR "caller ID spoofing"
+"假APP" OR "假 App" OR "假應用程式" OR "惡意APP" OR "惡意 App" OR "惡意應用程式" OR "山寨App" OR "惡意APK" OR "fake app" OR "malicious app" OR "mobile malware"
+"遙距控制騙案" OR "遠端控制詐騙" OR "螢幕共享騙案" OR "屏幕共享詐騙" OR "remote access scam" OR "screen sharing scam"
+"網購騙案" OR "網購詐騙" OR "網上購物騙案" OR "二手交易騙案" OR "退款騙案" OR "假門票" OR "門票騙案" OR "演唱會騙案" OR "機票騙案" OR "訂房騙案"
+("網購" OR "客服" OR "旋轉拍賣" OR Carousell OR HKTVmall OR 淘寶) (騙案 OR 詐騙 OR 假冒 OR 盜用)
+"online shopping fraud" OR "shopping scam" OR "marketplace scam" OR "ticket scam" OR "refund scam" OR "e-commerce fraud"
 
 # @group: 網騙｜釣魚網站／惡意域名
-"釣魚網站" OR "钓鱼网站" OR "網絡釣魚" OR "網路釣魚"
-"假網站" OR "偽冒網站" OR "假冒網站" OR "欺詐網站"
-"詐騙網站" OR "虛假網站" OR "仿冒網站" OR "山寨網站"
-"偽冒網頁" OR "假登入頁面" OR "虛假登入頁面"
-"可疑網址" OR "可疑連結" OR "惡意網址" OR "惡意連結"
-"釣魚連結" OR "欺詐連結" OR "詐騙連結"
-"惡意域名" OR "可疑域名" OR "欺詐域名" OR "假冒域名"
-"域名仿冒" OR "網域仿冒" OR "網域名稱濫用"
-"網站重定向" (詐騙 OR 釣魚 OR 惡意)
-"搜尋引擎" (釣魚 OR 詐騙 OR 惡意廣告)
-"搜尋結果" (假網站 OR 釣魚 OR 詐騙)
-"QR Code" (釣魚 OR 詐騙 OR 騙案 OR 惡意)
-"二維碼" (釣魚 OR 詐騙 OR 騙案 OR 惡意)
-phishing OR "phishing website" OR "phishing domain"
-"phishing campaign" OR "phishing kit" OR "credential phishing"
-"malicious domain" OR "fraudulent domain" OR "domain abuse"
-typosquatting OR cybersquatting OR "domain impersonation"
-"lookalike domain" OR "homograph attack"
-"phishing-as-a-service" OR "Phishing as a Service"
-"search engine poisoning" OR "SEO poisoning" OR malvertising
-quishing OR "QR code phishing" OR "QR code scam"
-
-
-# @group: 網騙｜短訊／電郵／電話
-"欺詐短訊" OR "詐騙短訊" OR "釣魚短訊" OR "短訊騙案"
-"欺詐訊息" OR "詐騙訊息" OR "可疑訊息" OR "惡意訊息"
-"釣魚訊息" OR "虛假訊息" OR "假冒短訊"
-"欺詐電郵" OR "詐騙電郵" OR "釣魚電郵" OR "釣魚郵件"
-"惡意電郵" OR "惡意附件" OR "欺詐郵件"
-"商務電郵詐騙" OR "商業電郵詐騙" OR "電郵騙案"
-"電話騙案" OR "電話詐騙" OR "詐騙電話" OR "欺詐電話"
-"猜猜我是誰" OR "猜猜我是誰騙案"
-"語音詐騙" OR "變聲詐騙" OR "冒認來電"
-smishing OR vishing OR "SMS phishing" OR "voice phishing"
-"spear phishing" OR "email phishing" OR "email scam"
-"business email compromise" OR "email compromise"
-"CEO fraud" OR "invoice fraud" OR "payment redirection fraud"
-"fraudulent SMS" OR "fraudulent email" OR "scam call"
-
-
-# @group: 網騙｜假APP／惡意應用程式
-"假APP" OR "假 App" OR "假應用程式" OR "仿冒應用程式"
-"惡意APP" OR "惡意 App" OR "惡意應用程式" OR "山寨App"
-"假投資APP" OR "假銀行APP" OR "假交易平台"
-"惡意APK" OR "惡意安裝檔" OR "第三方應用程式詐騙"
-"遙距控制" (騙案 OR 詐騙 OR 盜用)
-"遠端控制" (騙案 OR 詐騙 OR 盜用)
-"螢幕共享" (騙案 OR 詐騙 OR 盜用)
-"屏幕共享" (騙案 OR 詐騙 OR 盜用)
-"fake app" OR "fraudulent app" OR "malicious app"
-"malicious APK" OR "banking malware" OR "mobile malware"
-"remote access scam" OR "screen sharing scam"
-"app sideloading" (scam OR malware OR fraud)
-
-
-# @group: 網騙｜網購／票務／二手交易
-"網購騙案" OR "網購詐騙" OR "網上購物騙案"
-"網上交易騙案" OR "二手交易騙案" OR "拍賣騙案"
-"假貨騙案" OR "購物騙案" OR "退款騙案" OR "退款詐騙"
-"演唱會騙案" OR "門票騙案" OR "門票詐騙" OR "假門票"
-"假訂房網站" OR "旅遊騙案" OR "機票騙案"
-"網購" (騙案 OR 詐騙 OR 假貨 OR 假網站 OR 盜用)
-"客服" (騙案 OR 詐騙 OR 假冒 OR 偽冒 OR 盜用)
-"電子優惠券" (詐騙 OR 騙案 OR 假冒)
-(Carousell OR 旋轉拍賣 OR 淘寶 OR 京東 OR HKTVmall) (騙案 OR 詐騙 OR 假冒 OR 盜用 OR 外洩)
-(Amazon OR eBay OR Temu OR Shopee OR Lazada) (scam OR fraud OR phishing OR breach)
-"shopping scam" OR "ticket scam" OR "marketplace scam"
-"refund scam" OR "e-commerce fraud" OR "online shopping fraud"
-
-
-# @group: 網騙｜投資／情緣／求職／貸款
-"投資騙案" OR "投資詐騙" OR "網上投資騙案"
-"假投資平台" OR "虛假投資平台" OR "假股票平台"
-"股票騙案" OR "炒股騙案" OR "外匯騙案" OR "基金騙案"
-"高回報騙局" OR "保證回報" OR "龐氏騙局"
-"情緣騙案" OR "網上情緣騙案" OR "交友騙案" OR "愛情騙局"
-"殺豬盤" OR "杀猪盘" OR "投資情緣騙案"
-"求職騙案" OR "招聘騙案" OR "求職詐騙"
-"刷單騙案" OR "刷單詐騙" OR "刷单诈骗"
-"搶單騙案" OR "任務騙案" OR "兼職騙案"
-"貸款騙案" OR "借貸騙案" OR "貸款詐騙"
-"援交騙案" OR "裸聊勒索" OR "裸聊騙案"
-"investment scam" OR "investment fraud" OR "Ponzi scheme"
-"romance scam" OR "romance fraud" OR "pig butchering scam"
-"job scam" OR "recruitment scam" OR "task scam"
-"loan scam" OR "advance fee fraud" OR sextortion
-
-
-# @group: 網騙｜電訊／偽基站／SIM卡
-"偽基站" OR "假基站" OR "偽冒基站" OR "流動偽基站"
-"偽基站短訊" OR "假基站短訊" OR "偽冒流動通訊基站"
-"貓池" OR "猫池" OR "GOIP" OR "電話卡農場"
-"來電顯示偽冒" OR "偽冒來電" OR "假冒來電顯示"
-"短訊發送人名稱" (偽冒 OR 詐騙 OR 騙案)
-"短訊發送人" (假冒 OR 偽冒 OR 詐騙)
-"電話卡" (詐騙 OR 騙案 OR 洗錢 OR 盜用)
-"實名登記" (詐騙 OR 濫用 OR 騙案 OR 偽造)
-"SIM卡" (盜用 OR 騎劫 OR 詐騙 OR 非法 OR 補領)
-"SIM卡交換" OR "SIM卡騎劫" OR "SIM卡劫持"
-"SMS blaster" OR "fake base station" OR "rogue base station"
-"SIM swap" OR "SIM swapping" OR "SIM hijacking"
-"SIM farm" OR "SIM box" OR "SIM box fraud"
-"caller ID spoofing" OR "SMS spoofing" OR "sender ID spoofing"
-"telecom fraud" OR "telecommunications fraud"
-"IMSI catcher" (scam OR fraud OR investigation)
-
-
-# @group: 支付｜電子支付／電子錢包
-"支付寶" (騙案 OR 詐騙 OR 假冒 OR 盜用 OR 可疑交易)
-"微信支付" (騙案 OR 詐騙 OR 假冒 OR 盜用)
-"八達通" (騙案 OR 詐騙 OR 假冒 OR 盜用 OR 漏洞)
-"轉數快" (騙案 OR 詐騙 OR 盜用 OR 洗錢 OR 可疑交易)
-"流動支付" (騙案 OR 詐騙 OR 盜用 OR 安全漏洞)
-"電子支付" (騙案 OR 詐騙 OR 盜用 OR 安全漏洞)
-"電子錢包" (騙案 OR 詐騙 OR 盜用 OR 入侵)
-"支付平台" (入侵 OR 外洩 OR 詐騙 OR 盜用 OR 漏洞)
-"支付系統" (入侵 OR 攻擊 OR 癱瘓 OR 漏洞)
-"儲值支付工具" (詐騙 OR 盜用 OR 漏洞 OR 洗錢)
-(Alipay OR AlipayHK OR WeChat Pay OR PayMe) (scam OR fraud OR phishing OR breach OR theft)
-(Apple Pay OR Google Pay OR Samsung Pay) (scam OR fraud OR theft OR phishing)
-(PayPal OR Stripe OR Wise OR Revolut) (scam OR fraud OR breach OR theft)
-"Faster Payment System" (fraud OR scam OR theft OR outage)
-"mobile payment fraud" OR "digital wallet fraud" OR "payment fraud"
-"contactless payment fraud" OR "NFC payment fraud"
-
-
-# @group: 支付｜銀行／信用卡／未授權交易
-"信用卡盜用" OR "信用卡被盜用" OR "信用卡盜刷"
-"信用卡騙案" OR "信用卡詐騙" OR "信用卡資料外洩"
-"扣賬卡盜用" OR "提款卡盜用" OR "銀行卡盜用"
-"未授權交易" OR "未經授權交易" OR "非授權交易"
-"可疑交易" OR "異常交易" OR "不明交易"
-"不明扣款" OR "可疑扣款" OR "非法扣款"
-"銀行存款被盜" OR "銀行帳戶被清空" OR "存款失竊"
-"網上銀行" (騙案 OR 詐騙 OR 入侵 OR 盜用 OR 騎劫)
-"銀行系統" (入侵 OR 攻擊 OR 外洩 OR 癱瘓 OR 漏洞)
-"信用卡資料" (外洩 OR 外泄 OR 洩漏 OR 盜取)
-"支付驗證" (詐騙 OR 盜用 OR 漏洞)
-"credit card fraud" OR "credit card theft" OR "card misuse"
-"unauthorized transaction" OR "unauthorised transaction"
-"unauthorized payment" OR "suspicious transaction"
-"bank account takeover" OR "online banking fraud"
-"card-not-present fraud" OR "card skimming" OR "carding fraud"
-"payment gateway breach" OR "payment processor breach"
-
-
-# @group: 支付｜洗錢／傀儡戶口／犯罪收益
-"洗錢" OR "清洗黑錢" OR "清洗黑錢罪" OR "清洗犯罪得益"
-"傀儡戶口" OR "傀儡帳戶" OR "傀儡銀行戶口"
-"人頭帳戶" OR "人頭戶口" OR "人頭銀行帳戶"
-"借出戶口" OR "出售銀行戶口" OR "租借銀行戶口"
-"銀行戶口" (洗錢 OR 詐騙 OR 凍結 OR 傀儡)
-"犯罪得益" OR "犯罪收益" OR "非法資金" OR "贓款"
-"資金追蹤" OR "資金流向" OR "追查贓款"
-"地下錢莊" OR "地下銀行" OR "非法匯款"
-"凍結資產" OR "凍結戶口" OR "凍結騙款"
-"money laundering" OR "money mule" OR "mule account"
-"stooge account" OR "criminal proceeds" OR "illicit funds"
-"financial crime" OR "illicit finance" OR "underground banking"
-
-
-# @group: 虛擬資產｜加密貨幣／交易所
-"加密貨幣" OR "虛擬資產" OR "虛擬貨幣" OR "數碼資產"
-"比特幣" (騙案 OR 詐騙 OR 盜用 OR 洗錢 OR 失竊)
-"以太幣" (騙案 OR 詐騙 OR 盜用 OR 洗錢 OR 失竊)
-"穩定幣" (騙案 OR 詐騙 OR 盜用 OR 洗錢 OR 監管)
-(USDT OR USDC OR Tether) (詐騙 OR 騙案 OR 洗錢 OR 凍結 OR 盜用)
-"虛擬資產交易平台" (騙案 OR 詐騙 OR 入侵 OR 洗錢 OR 監管)
-"交易所" (入侵 OR 攻擊 OR 騙案 OR 詐騙 OR 盜用 OR 癱瘓 OR 外洩)
-"加密錢包" (盜用 OR 入侵 OR 詐騙 OR 失竊)
-"虛擬貨幣錢包" (盜用 OR 入侵 OR 詐騙 OR 失竊)
-"冷錢包" OR "熱錢包" OR "錢包地址"
-"智能合約" (漏洞 OR 攻擊 OR 詐騙 OR 盜用)
-"跨鏈橋" (攻擊 OR 入侵 OR 漏洞 OR 失竊)
-(Binance OR Coinbase OR OKX OR Bybit OR Kraken OR HashKey OR OSL) (hack OR breach OR fraud OR scam OR theft)
-(Bitcoin OR Ethereum OR cryptocurrency) (scam OR fraud OR theft OR hack OR laundering)
-"crypto scam" OR "crypto fraud" OR "crypto theft"
-"crypto exchange hack" OR "crypto exchange breach"
-"wallet drainer" OR "address poisoning" OR "crypto phishing"
-"rug pull" OR "DeFi exploit" OR "smart contract exploit"
-
-
-# @group: 虛擬資產｜區塊鏈鑑證／資金追蹤
-"區塊鏈鑑證" OR "區塊鏈分析" OR "鏈上追蹤" OR "鏈上分析"
-"虛擬資產追蹤" OR "加密貨幣追蹤" OR "虛擬貨幣追蹤"
-"錢包地址" (洗錢 OR 詐騙 OR 贓款 OR 追蹤)
-"混幣器" OR "混幣服務" OR "混幣平台"
-"區塊鏈" (洗錢 OR 詐騙 OR 鑑證 OR 犯罪得益)
-"blockchain forensics" OR "blockchain investigation"
-"crypto tracing" OR "on-chain investigation" OR "on-chain forensics"
-"wallet clustering" OR "crypto money laundering"
-"crypto mixer" OR "cryptocurrency tumbler"
-(Chainalysis OR TRM Labs OR Elliptic) (fraud OR crime OR laundering OR investigation)
-
-
-# @group: 網安｜綜合威脅／網絡攻擊
-"網安" OR "網絡安全" OR "網絡保安" OR "資訊保安"
-"網路安全" OR "資訊安全" OR "信息安全" OR "网络安全"
-"網攻" OR "網絡攻擊" OR "網路攻擊" OR "网络攻击"
-"網絡威脅" OR "網絡風險" OR "網絡安全事故"
-"網絡安全事件" OR "資訊保安事故" OR "資安事件"
-"黑客攻擊" OR "駭客攻擊" OR "黑客活動"
-cybersecurity OR infosec OR cyberattack OR "cyber attack"
-"cyber threat" OR "cyber incident" OR "security incident"
-"cyber espionage" OR "cyber warfare" OR "cyber sabotage"
-
-
-# @group: 網安｜伺服器／系統入侵
-"伺服器入侵" OR "伺服器被入侵" OR "服務器被入侵"
-"系統入侵" OR "電腦系統入侵" OR "網絡入侵"
-"黑客入侵" OR "駭客入侵" OR "黑客組織"
-"未授權存取" OR "未經授權存取" OR "未經授權訪問"
-"網站被入侵" OR "網站遭入侵" OR "網站被黑"
-"網站篡改" OR "網頁竄改" OR "網站遭篡改"
-"電腦系統" (入侵 OR 攻擊 OR 漏洞 OR 癱瘓 OR 外洩)
-"資料庫" (入侵 OR 外洩 OR 外泄 OR 失竊 OR 攻擊)
-"server intrusion" OR "server breach" OR "system intrusion"
-"network intrusion" OR "unauthorized access" OR "unauthorised access"
-"website compromise" OR "website defacement"
-"database breach" OR "database compromise"
-
-
-# @group: 網安｜漏洞／零日漏洞／修補
-"安全漏洞" OR "系統漏洞" OR "軟件漏洞" OR "資安漏洞"
-"零日漏洞" OR "零時差漏洞" OR "零天漏洞"
-"漏洞利用" OR "漏洞攻擊" OR "漏洞披露" OR "漏洞通報"
-"漏洞修補" OR "修補漏洞" OR "安全修補" OR "修補程式"
-"重大漏洞" OR "嚴重漏洞" OR "高危漏洞"
-"遠端程式碼執行" OR "遠程代碼執行"
-"權限提升" OR "權限升級" OR "驗證繞過"
-"沙盒逃逸" OR "沙盒突破"
-"zero-day" OR "zero day vulnerability" OR "0-day vulnerability"
-"critical vulnerability" OR "security vulnerability" OR CVE
-"actively exploited vulnerability" OR "known exploited vulnerability"
-"remote code execution" OR "privilege escalation"
-"authentication bypass" OR "sandbox escape" OR "sandbox breakout"
-"security patch" OR "emergency patch" OR "out-of-band patch"
-"vulnerability disclosure" OR "exploit in the wild"
-(CISA OR KEV OR NVD OR CVSS) (vulnerability OR exploit OR advisory)
-
-
-# @group: 網安｜APT／國家級威脅
-"進階持續性威脅" OR "高級持續性威脅" OR "持續性網絡攻擊"
-"國家級網絡攻擊" OR "國家支持黑客" OR "國家支持駭客"
-"網絡間諜" OR "網絡間諜活動" OR "網絡間諜組織"
-"黑客組織" (攻擊 OR 入侵 OR 間諜 OR 外洩)
-"advanced persistent threat" OR "APT campaign"
-"state-sponsored hackers" OR "state-backed hackers"
-"nation-state cyberattack" OR "cyber espionage campaign"
-"threat actor" OR "threat group" OR "intrusion campaign"
-
-
-# @group: 網安｜惡意軟件／木馬／殭屍網絡
-"惡意軟件" OR "惡意程式" OR "惡意代碼" OR "恶意软件"
-"病毒檔案" OR "惡意檔案" OR "感染檔案"
-"木馬程式" OR "木馬病毒" OR "銀行木馬"
-"間諜軟件" OR "間諜程式" OR "監控軟件"
-"資訊竊取程式" OR "資訊竊取惡意軟件"
-"殭屍網絡" OR "殭屍網路" OR "僵尸网络"
-"後門程式" OR "惡意後門" OR "惡意腳本"
-"散播" (病毒 OR 惡意軟件 OR 木馬 OR 勒索軟件)
-malware OR spyware OR botnet OR infostealer OR stealer
-"malicious file" OR "malicious code" OR "malicious payload"
-"banking trojan" OR "remote access trojan"
-"information stealer" OR "credential stealer"
-"malware campaign" OR "malware infection" OR "botnet takedown"
-"fileless malware" OR "memory-resident malware"
-
-
-# @group: 網安｜勒索軟件／資料勒索
-"勒索軟件" OR "勒索程式" OR "勒索病毒" OR "勒索软件"
-"勒索攻擊" OR "勒索集團" OR "勒索黑客"
-"資料勒索" OR "數據勒索" OR "雙重勒索"
-"贖金" (黑客 OR 網攻 OR 勒索軟件 OR 資料外洩)
-"資料被加密" OR "系統被加密" OR "檔案被加密"
-ransomware OR "ransomware attack" OR "ransomware gang"
-"data extortion" OR "double extortion" OR "triple extortion"
-"ransomware-as-a-service" OR "ransomware leak site"
-"ransomware victim" OR "ransomware data leak"
-
-
-# @group: 網安｜DDoS／服務中斷
-DDoS OR "DDoS攻擊" OR "分散式阻斷服務" OR "分散式拒絕服務"
-"阻斷服務攻擊" OR "拒絕服務攻擊" OR "denial of service attack"
-"網站癱瘓" OR "系統癱瘓" OR "網絡癱瘓" OR "平台癱瘓"
-"服務中斷" OR "系統故障" OR "大規模斷線"
-"癱瘓" (網站 OR 伺服器 OR 系統 OR 平台 OR 網絡)
-"服務不可用" OR "網絡服務中斷" OR "網絡故障"
-"network outage" OR "service outage" OR "major outage"
-"Internet outage" OR "platform outage" OR "system outage"
-"traffic flood" OR "DDoS campaign" OR "botnet attack"
-
-
-# @group: 網安｜憑證／密碼／身分存取
-"憑證" (外洩 OR 外泄 OR 被盜 OR 盜用 OR 偽造)
-"密碼外洩" OR "密碼洩漏" OR "密碼被盜"
-"帳密外洩" OR "帳號密碼外洩" OR "登入資料外洩"
-"暴力破解" OR "撞庫攻擊" OR "密碼噴灑"
-"多重身份驗證" (繞過 OR 攻擊 OR 漏洞 OR 盜用)
-"數碼證書" (偽造 OR 盜用 OR 外洩 OR 失竊)
-"API密鑰" (外洩 OR 盜用 OR 失竊 OR 濫用)
-"credential theft" OR "credential leak" OR "credential compromise"
-"credential stuffing" OR "password spraying" OR "brute force attack"
-"MFA bypass" OR "MFA fatigue" OR "authentication attack"
-"API key leak" OR "API key theft" OR "secret leakage"
-"certificate compromise" OR "stolen certificate"
-
-
-# @group: 網安｜供應鏈／第三方／開源軟件
-"供應鏈攻擊" OR "供應鏈入侵" OR "軟件供應鏈攻擊"
-"第三方供應商" (入侵 OR 外洩 OR 漏洞 OR 攻擊)
-"軟件更新" (惡意 OR 入侵 OR 攻擊 OR 供應鏈)
-"開源軟件" (惡意 OR 漏洞 OR 入侵 OR 攻擊)
-"套件" (惡意 OR 後門 OR 供應鏈攻擊)
-"software supply chain attack" OR "supply chain compromise"
-"third-party breach" OR "vendor breach"
-"malicious package" OR "dependency compromise"
-"dependency confusion" OR "package typosquatting"
-(npm OR PyPI OR GitHub) (malware OR compromise OR "malicious package" OR "supply chain attack")
-
-
-# @group: 網安｜雲端／容器／API
-"雲端安全" OR "雲端入侵" OR "雲端資料外洩"
-"雲端服務" (入侵 OR 外洩 OR 攻擊 OR 癱瘓)
-"容器安全" OR "容器逃逸" OR "容器漏洞"
-"API安全" OR "API漏洞" OR "API攻擊" OR "API外洩"
-"API濫用" OR "API金鑰外洩" OR "API密鑰外洩"
-"設定錯誤" (外洩 OR 入侵 OR 漏洞 OR 安全)
-(AWS OR Azure OR GCP OR Cloudflare) (breach OR exploit OR vulnerability OR outage)
-(Docker OR Kubernetes) (vulnerability OR breach OR malware OR escape)
-"cloud breach" OR "cloud compromise" OR "cloud misconfiguration"
-"container escape" OR "container security incident"
-"API abuse" OR "API attack" OR "API vulnerability"
-"exposed database" OR "exposed storage bucket"
-
-
-# @group: 網安｜防火牆／VPN／網絡設備
-VPN (漏洞 OR 外洩 OR 外泄 OR 攻擊 OR 入侵 OR 惡意 OR 風險)
-"防火牆" (漏洞 OR 攻擊 OR 入侵 OR 繞過 OR 設定錯誤)
-"路由器" (漏洞 OR 攻擊 OR 入侵 OR 感染 OR 劫持)
-"網絡設備" (漏洞 OR 入侵 OR 攻擊 OR 感染)
-"網絡閘道" (漏洞 OR 攻擊 OR 入侵)
-"VPN vulnerability" OR "VPN exploit" OR "VPN compromise"
-"firewall vulnerability" OR "firewall exploit" OR "firewall breach"
-"router vulnerability" OR "router compromise"
-(Fortinet OR FortiGate OR Cisco OR Palo Alto Networks) (vulnerability OR exploit OR breach)
-(Ivanti OR SonicWall OR Check Point OR Citrix) (vulnerability OR exploit OR breach)
-
-
-# @group: 網安｜DNS／網域／互聯網基礎設施
-"DNS劫持" OR "DNS污染" OR "DNS攻擊" OR "DNS隧道"
-"域名劫持" OR "網域劫持" OR "網域名稱劫持"
-"流量劫持" OR "路由劫持" OR "流量重定向"
-"網絡流量" (異常 OR 攻擊 OR 外洩 OR 劫持)
-"DNS hijacking" OR "DNS poisoning" OR "DNS attack"
-"DNS tunneling" OR "DNS tunnelling"
-"domain hijacking" OR "domain takeover" OR "subdomain takeover"
-"BGP hijacking" OR "route hijacking" OR "route leak"
-"certificate transparency" (abuse OR phishing OR malware)
-
-
-# @group: 網安｜資料外洩／私隱／資料販賣
-"資料外洩" OR "數據外洩" OR "私隱外洩"
-"資料外泄" OR "數據外泄" OR "資料洩漏"
-"數據泄露" OR "数据泄露" OR "個資外洩"
-"個人資料" (外洩 OR 外泄 OR 盜用 OR 洩漏 OR 被盜)
-"客戶資料" (外洩 OR 外泄 OR 洩漏 OR 被盜)
-"會員資料" (外洩 OR 外泄 OR 洩漏 OR 被盜)
-"病人資料" (外洩 OR 外泄 OR 洩漏 OR 被盜)
-"身份證資料" (外洩 OR 洩漏 OR 盜用 OR 被盜)
-"資料販賣" OR "個資販賣" OR "出售個人資料"
-"私隱專員" OR "私隱專員公署" OR "起底"
-"data breach" OR "data leak" OR "databreach" OR "dataleak"
-"data theft" OR "data exfiltration" OR "data exposure"
-"personal data breach" OR "customer data breach"
-"privacy breach" OR "privacy violation" OR doxxing
-"stolen database" OR "stolen personal data"
-
-
-# @group: 網安｜SOC／威脅情報／防禦
-"網安中心" OR "網絡安全中心" OR "網絡保安中心"
-"網絡安全營運中心" OR "網絡安全運營中心"
-"安全營運中心" OR "安全運營中心"
-"網絡威脅情報" OR "網絡安全情報" OR "威脅情報"
-"網絡安全演習" OR "網絡攻防演習"
-"網絡安全預警" OR "網絡安全警報" OR "安全通告"
-"網絡安全防護" OR "網絡安全監察" OR "網絡防禦"
-"威脅偵測" OR "異常偵測" OR "入侵偵測"
-"security operations center" OR "security operations centre"
-"cyber threat intelligence" OR "threat intelligence sharing"
-"threat hunting" OR "threat detection" OR "cyber defense"
-"cyber resilience" OR "cybersecurity exercise"
-"security advisory" OR "cybersecurity advisory"
-"endpoint detection" OR "network detection and response"
-
-
-# @group: 網安｜數碼鑑證／事故應變
-"數碼鑑證" OR "數碼鑒證" OR "數位鑑識"
-"電腦鑑證" OR "電子鑑證" OR "電子數據取證"
-"電子證據" OR "數碼證據" OR "數位證據"
-"網絡事故應變" OR "網絡安全事故調查"
-"入侵調查" OR "網絡攻擊調查" OR "惡意軟件分析"
-"事件應變" OR "事故應變" OR "事故根因"
-"根本原因分析" (入侵 OR 攻擊 OR 網安 OR 外洩)
-"digital forensics" OR "computer forensics" OR "network forensics"
-"digital evidence" OR "forensic investigation"
-"incident response" OR "digital forensics and incident response"
-"DFIR" OR "malware analysis" OR "breach investigation"
-"post-incident report" OR "cyber incident investigation"
-
-
-# @group: 網安｜關鍵基礎設施／OT／ICS
-"關鍵基礎設施" OR "關鍵基建" OR "重要基礎設施"
-"關鍵資訊基礎設施" OR "重要電腦系統"
-"關鍵基礎設施保護" OR "關鍵基礎設施安全"
-"工業控制系統" OR "工控安全" OR "工業網絡安全"
-"能源系統" (網攻 OR 入侵 OR 癱瘓 OR 外洩)
-"電力系統" (網攻 OR 入侵 OR 癱瘓)
-"供水系統" (網攻 OR 入侵 OR 癱瘓)
-"交通系統" (網攻 OR 入侵 OR 癱瘓)
-"機場系統" (網攻 OR 入侵 OR 癱瘓 OR 外洩)
-"醫療系統" (網攻 OR 入侵 OR 癱瘓 OR 外洩)
-"電訊網絡" (網攻 OR 入侵 OR 癱瘓 OR 外洩)
-"critical infrastructure cybersecurity" OR "critical infrastructure attack"
-"industrial control system security" OR "industrial cyberattack"
-"OT security" OR "ICS security" OR "SCADA security"
-"critical infrastructure ransomware" OR "critical infrastructure breach"
-
-
-# @group: AI｜人工智能／深度偽造詐騙
-"人工智能" (騙案 OR 詐騙 OR 偽冒 OR 勒索 OR 盜用)
-"AI詐騙" OR "AI騙案" OR "AI網騙" OR "AI騙局"
-"AI換臉" OR "AI變聲" OR "AI冒認"
-"深度偽造" OR "深偽技術" OR "深度造假"
-"聲音複製" OR "聲音克隆" OR "語音克隆"
-"虛假視像會議" OR "假視像會議" OR "假視訊會議"
-"AI生成" (詐騙 OR 釣魚 OR 假網站 OR 惡意內容)
-Deepfake (scam OR fraud OR impersonation OR extortion)
-"AI scam" OR "AI fraud" OR "AI-generated phishing"
-"AI-powered phishing" OR "AI-enabled cybercrime"
-"voice cloning scam" OR "voice cloning fraud"
-"synthetic media fraud" OR "deepfake fraud"
-
-
-# @group: AI｜模型／LLM／AI Agent安全
-"人工智能安全" OR "AI安全" OR "大型語言模型安全"
-"提示詞注入" OR "提示注入" OR "指令注入"
-"模型越獄" OR "AI越獄" OR "模型攻擊"
-"模型投毒" OR "數據投毒" OR "資料投毒"
-"模型權重" (外洩 OR 盜取 OR 竄改 OR 投毒)
-"AI代理" (入侵 OR 攻擊 OR 漏洞 OR 風險)
-"AI智能體" (入侵 OR 攻擊 OR 漏洞 OR 風險)
-"AI代理安全" OR "智能體安全" OR "AI供應鏈安全"
-"prompt injection" OR "indirect prompt injection"
-"LLM jailbreak" OR "AI jailbreak" OR "LLM vulnerability"
-"model poisoning" OR "training data poisoning" OR "model theft"
-"AI agent security" OR "agentic AI security"
-"AI agent compromise" OR "agentic threat"
-"LLM data leakage" OR "LLM security" OR "LLM supply chain attack"
-"MCP security" OR "MCP vulnerability" OR "MCP prompt injection"
-"AI tool abuse" OR "AI-generated malware"
-
-
-# @group: AI｜平台／服務／API安全
-(OpenAI OR ChatGPT) (outage OR breach OR vulnerability OR jailbreak OR attack)
-(Claude OR Anthropic) (outage OR breach OR vulnerability OR jailbreak OR attack)
-(Gemini OR DeepSeek OR Grok OR Copilot) (outage OR breach OR vulnerability OR attack)
-(OpenAI OR ChatGPT OR Claude) (癱瘓 OR 故障 OR 漏洞 OR 入侵 OR 外洩 OR 越獄)
-(Gemini OR DeepSeek OR Grok OR Copilot) (癱瘓 OR 漏洞 OR 入侵 OR 外洩 OR 越獄)
-"AI API" (abuse OR theft OR leak OR compromise OR fraud)
-"AI平台" (資料外洩 OR 入侵 OR 漏洞 OR 濫用)
-"AI服務" (癱瘓 OR 外洩 OR 入侵 OR 漏洞)
-"AI coding agent" (vulnerability OR compromise OR "prompt injection")
-"AI code assistant" (vulnerability OR breach OR malware)
-
-
-# @group: 平台｜社交媒體／即時通訊
-"社交媒體" (騙案 OR 詐騙 OR 假冒 OR 盜用 OR 騎劫)
-"社交平台" (騙案 OR 詐騙 OR 入侵 OR 外洩 OR 惡意)
-"即時通訊" (騙案 OR 詐騙 OR 騎劫 OR 惡意)
-(WhatsApp OR Telegram OR Signal) (騙案 OR 詐騙 OR 騎劫 OR 盜用 OR 外洩)
-(Facebook OR Instagram OR Threads) (騙案 OR 詐騙 OR 假冒 OR 盜用 OR 騎劫)
-(WeChat OR 微信 OR 小紅書 OR 抖音) (騙案 OR 詐騙 OR 假冒 OR 騎劫 OR 外洩)
-(TikTok OR Discord OR Snapchat OR LINE) (騙案 OR 詐騙 OR 盜用 OR 外洩)
-(WhatsApp OR Telegram OR Signal) (scam OR fraud OR hijacking OR phishing OR breach)
-(Facebook OR Instagram OR Threads) (scam OR fraud OR hijacking OR phishing OR breach)
-(TikTok OR Discord OR Snapchat OR LINE) (scam OR fraud OR phishing OR breach)
-(YouTube OR Reddit OR LinkedIn) (scam OR phishing OR malware OR breach)
-"social media scam" OR "social media fraud" OR "social media account takeover"
-"messaging app scam" OR "messaging app hijacking"
-
-
-# @group: 平台｜廣告／搜尋引擎／假冒內容
-"詐騙廣告" OR "欺詐廣告" OR "虛假廣告" OR "假冒廣告"
-"假投資廣告" OR "假名人廣告" OR "惡意廣告"
-"搜尋廣告" (詐騙 OR 釣魚 OR 假冒)
-"贊助廣告" (騙案 OR 詐騙 OR 釣魚)
-"社交媒體廣告" (詐騙 OR 騙案 OR 假冒)
-(Google OR Bing OR Facebook OR Instagram) (詐騙廣告 OR 釣魚廣告 OR 假冒廣告)
-"scam advertisement" OR "fraudulent advertisement"
-"malicious advertising" OR "fake investment advertisement"
-"search advertising scam" OR "social media advertising fraud"
-
-
-# @group: 平台｜服務故障／大規模中斷
-(WhatsApp OR Facebook OR Instagram OR Threads) (outage OR downtime)
-(Telegram OR Signal OR Discord OR TikTok) (outage OR downtime)
-(Google OR Gmail OR YouTube OR Microsoft OR Outlook) (outage OR downtime)
-(AWS OR Azure OR Cloudflare OR Akamai) (outage OR downtime)
-(WhatsApp OR Facebook OR Instagram OR Telegram) (癱瘓 OR 故障 OR 斷線)
-(Google OR Microsoft OR Cloudflare OR AWS) (癱瘓 OR 故障 OR 服務中斷)
-
-
-# @group: 網罪｜科技罪案／網絡犯罪
-"科技罪案" OR "網絡罪案" OR "網絡犯罪" OR "電腦罪案"
-"電腦犯罪" OR "科技犯罪" OR "网络犯罪"
-"非法入侵電腦" OR "不誠實取用電腦"
-"未經授權取用電腦" OR "未獲授權取用電腦"
-"網絡犯罪集團" OR "科技罪案集團"
-"跨境科技罪案" OR "跨境網絡犯罪"
-"網絡犯罪調查" OR "科技罪案調查"
-cybercrime OR "technology crime" OR "computer crime"
-"cybercrime syndicate" OR "cybercrime investigation"
-"cybercrime operation" OR "cybercrime crackdown"
-
-
-# @group: 網罪｜暗網／非法市場／犯罪服務
-"暗網" OR "黑暗網絡" OR "暗網市場"
-"暗網交易" OR "暗網犯罪" OR "暗網資料"
-"暗網" (洗錢 OR 詐騙 OR 資料外洩 OR 拘捕 OR 販賣)
-"黑客服務" OR "黑客出租" OR "犯罪即服務"
-"資料販賣平台" OR "帳戶販賣" OR "密碼販賣"
-"非法交易平台" OR "網絡犯罪市場"
-"dark web" OR darknet OR "dark web marketplace"
-"cybercrime marketplace" OR "underground forum"
-"crime-as-a-service" OR "cybercrime-as-a-service"
-"initial access broker" OR "stolen credentials marketplace"
-"dark web takedown" OR "criminal marketplace takedown"
-
-
-# @group: 網罪｜非法內容／網絡勒索
-"網絡勒索" OR "網上勒索" OR "網絡恐嚇"
-"網絡欺凌" OR "網絡滋擾" OR "網絡跟蹤"
-"網絡色情勒索" OR "私密影像勒索"
-"未經同意發布私密影像" OR "非法發布私密影像"
-"兒童色情" OR "兒童性虐待材料" OR "兒童性剝削"
-"社交平台" (淫褻 OR 非法內容 OR 恐怖活動 OR 極端主義)
-"即時通訊平台" (非法內容 OR 淫褻 OR 犯罪 OR 洗錢)
-"散播" (非法內容 OR 淫褻內容 OR 惡意內容 OR 釣魚連結)
-(Telegram OR WhatsApp OR Signal OR Discord) (詐騙 OR 犯罪 OR 被控 OR 拘捕 OR 洗錢)
-"online extortion" OR "cyber extortion" OR "cyberstalking"
-"online sexual exploitation" OR "child sexual abuse material"
-"non-consensual intimate images" OR "online blackmail"
-
-
-# @group: 香港｜政府／公共機構／公共服務風險
-"香港政府" (網攻 OR 入侵 OR 外洩 OR 騙案 OR 假冒)
-"政府部門" (網攻 OR 入侵 OR 外洩 OR 騙案 OR 假冒)
-"政府網站" (入侵 OR 假冒 OR 釣魚 OR 騙案 OR 癱瘓)
-"公共機構" (網攻 OR 入侵 OR 外洩 OR 騙案)
-"醫管局" (外洩 OR 入侵 OR 網攻 OR 癱瘓 OR 詐騙)
-"入境處" (假冒 OR 騙案 OR 入侵 OR 外洩)
-"稅務局" (假冒 OR 騙案 OR 入侵 OR 外洩)
-"水務署" (假冒 OR 騙案 OR 入侵 OR 外洩)
-"運輸署" (假冒 OR 騙案 OR 入侵 OR 外洩)
-"香港郵政" (假冒 OR 騙案 OR 入侵 OR 外洩)
-"智方便" (騙案 OR 假冒 OR 盜用 OR 入侵 OR 外洩)
-"電子政府" (安全 OR 入侵 OR 外洩 OR 漏洞)
-"Hong Kong government" (cyberattack OR breach OR phishing OR impersonation)
-"Hospital Authority" (cyberattack OR breach OR ransomware)
-
-
-# @group: 香港｜金融監管／防騙機構
-"香港金融管理局" OR "香港金管局" OR "金管局"
-"證券及期貨事務監察委員會" OR "香港證監會"
-"投資者及理財教育委員會" OR "投委會"
-"香港銀行公會" (騙案 OR 詐騙 OR 網安 OR 洗錢)
-"金融機構" 香港 (騙案 OR 入侵 OR 外洩 OR 洗錢)
-"可疑投資產品" OR "可疑投資平台"
-"可疑虛擬資產交易平台" OR "無牌虛擬資產交易平台"
-(HKMA OR SFC) (fraud OR scam OR cybersecurity OR laundering OR warning)
-"Hong Kong Monetary Authority" (scam OR fraud OR cybersecurity)
-"Securities and Futures Commission" (scam OR fraud OR warning OR cybersecurity)
-
-
-# @group: 香港｜網安機構／法例／政策
-"香港電腦保安事故協調中心" OR HKCERT
-"數字政策辦公室" OR "政府資訊科技總監辦公室"
-"個人資料私隱專員公署" OR "私隱專員公署"
-"通訊事務管理局" OR "通訊事務管理局辦公室"
-"香港網絡安全" OR "香港網絡保安" OR "香港資訊保安"
-"保護關鍵基礎設施" OR "保護關鍵基礎設施電腦系統條例"
-"網絡安全法例" OR "網絡安全立法"
-"電腦罪行" OR "網絡罪行立法"
-"網絡安全政策" OR "網絡安全監管"
-"Hong Kong cybersecurity" OR "Hong Kong cyber security"
-"Hong Kong data breach" OR "Hong Kong data privacy"
-(HKCERT OR PCPD OR OFCA) (security OR fraud OR scam OR breach OR advisory)
-
-
-# @group: 香港警察｜綜合警務新聞
-"香港警察" OR "香港警方" OR "香港警務處" OR "香港警隊"
-"警務處" OR "港警" OR "香港警員"
-"香港警務人員" OR "香港執法人員"
-香港 (警方 OR 警察 OR 警隊 OR 警署 OR 警區)
-香港 (報警 OR 報案 OR 被捕 OR 拘捕 OR 執法)
-"Hong Kong Police" OR "Hong Kong Police Force" OR HKPF
-
-
-# @group: 香港警察｜警務處管理層／警務人員
-"警務處處長" OR "警務處副處長" OR "警務處高級助理處長"
-"警務處助理處長" OR "警務處管理層"
-香港 (總警司 OR 高級警司 OR 警司 OR 總督察 OR 高級督察)
-香港 (督察 OR 警署警長 OR 警長 OR 警員 OR 輔警)
-"Commissioner of Police" "Hong Kong"
-"Deputy Commissioner of Police" "Hong Kong"
-"Hong Kong police officer" OR "Hong Kong police officers"
-
-
-# @group: 香港警察｜警區／總區／部門
-"警察總區" OR "港島總區" OR "東九龍總區" OR "西九龍總區"
-"新界北總區" OR "新界南總區" OR "水警總區"
-"警察機動部隊" OR "衝鋒隊" OR "重案組"
-"刑事情報科" OR "商業罪案調查科" OR "毒品調查科"
-"有組織罪案及三合會調查科" OR "有組織罪案調查科"
-"國家安全處" OR "警方國安處" OR "警務處國安處"
-"刑事調查隊" OR "區刑事調查隊"
-"香港水警" OR "香港交通警" OR "香港輔助警察隊"
-香港 (O記 OR PTU OR CID OR 重案組 OR 水警 OR 交通警)
-
-
-# @group: 香港警察｜CSTCB／科技罪案／網絡安全
-"網絡安全及科技罪案調查科" OR "網罪科" OR CSTCB
-"網絡安全中心" 香港 警方
-"科技罪案調查" OR "網絡安全調查" OR "網絡罪案調查"
-"網絡安全及科技罪案" OR "科技罪案趨勢"
-"網絡安全報告" 香港
-"網絡安全營運中心聯盟" OR "網絡安全運營中心聯盟"
-"網絡安全演習" 香港 警方
-"Cyber Security and Technology Crime Bureau"
-"Cyber Security Division" "Hong Kong Police"
-"Security Operations Centre Alliance" "Hong Kong"
-
-
-# @group: 香港警察｜ADCC／反詐騙／防騙視伏器
-"反詐騙協調中心" OR ADCC
-"防騙視伏器" OR "防騙視伏App" OR Scameter
-"防騙易18222" OR "防騙易" OR "反詐騙聯合情報中心"
-"反詐騙行動" OR "跨境反詐騙" OR "跨境反騙"
-"反詐騙情報" OR "反詐騙警報"
-"警方防騙" OR "警方反詐騙" OR "警方反騙"
-"警方" (騙案趨勢 OR 科技罪案 OR 詐騙集團)
-"警方" (假網站 OR 釣魚網站 OR 惡意網址 OR 騎劫帳戶)
-"Anti-Deception Coordination Centre"
-"Anti-Deception Alliance" "Hong Kong"
-"Hong Kong Police" (scam OR fraud OR phishing OR deception)
-
-
-# @group: 香港警察｜公開執法／刑事調查
-香港 (警方拘捕 OR 警方搜查 OR 警方檢獲 OR 警方搗破)
-香港 (警方公布 OR 警方表示 OR 警方接報 OR 警方調查)
-香港 (警方破案 OR 聯合執法 OR 跨境執法 OR 警方行動)
-"警方搗破" (騙案 OR 詐騙 OR 洗錢 OR 科技罪案)
-"警方拘捕" (黑客 OR 騙徒 OR 詐騙集團 OR 洗錢)
-"警方檢獲" (電話卡 OR 電腦 OR 手機 OR 電子設備)
-"Hong Kong Police" (arrest OR investigation OR prosecution)
-"Hong Kong Police" (crackdown OR syndicate OR cybercrime)
-
-
-# @group: 香港警察｜警務科技／智慧警政
-"警務科技" OR "智慧警政" OR "智慧警務"
-"警務數碼化" OR "警務數字化" OR "警隊科技"
-"香港警察" (人工智能 OR 大數據 OR 數碼鑑證 OR 科技)
-"香港警隊" (人工智能 OR 資訊科技 OR 網絡安全)
-"警務處" (人工智能 OR AI OR 大數據 OR 數碼化)
-"數碼警政" OR "電子報案" OR "網上報案"
-"Hong Kong Police" (technology OR innovation OR digital transformation)
-"policing technology" OR "smart policing" OR "digital policing"
-
-
-# @group: 國際｜執法合作／科技罪案打擊
-"國際刑警" OR "國際刑警組織" OR INTERPOL
-"歐洲刑警組織" OR Europol
-"跨境執法" (詐騙 OR 網罪 OR 洗錢 OR 科技罪案)
-"聯合執法行動" (詐騙 OR 網罪 OR 洗錢)
-"國際反詐騙" OR "國際網絡安全合作"
-"國際科技罪案" OR "跨國科技罪案"
-(INTERPOL OR Europol OR FBI OR NCA) (cybercrime OR fraud OR ransomware OR phishing)
-"international cybercrime operation" OR "international cybercrime investigation"
-"cybercrime infrastructure takedown" OR "international anti-scam operation"
-
-
-# @group: 國際｜網安情報／安全公告
-(CISA OR NCSC OR ENISA) (cybersecurity OR vulnerability OR malware OR advisory)
-(Mandiant OR CrowdStrike OR SentinelOne) (threat OR malware OR cyberattack OR breach)
-("Microsoft Threat Intelligence" OR "Google Threat Intelligence") (attack OR threat OR malware)
-(Unit 42 OR Talos OR Secureworks) (malware OR ransomware OR threat OR vulnerability)
-(ESET OR Kaspersky OR Sophos OR Trend Micro) (malware OR ransomware OR threat OR vulnerability)
-"cyber threat report" OR "cybersecurity threat report"
-"threat intelligence report" OR "cybersecurity alert"
-"emerging cyber threat" OR "new malware campaign"
-"cybersecurity incident report" OR "major cyberattack"
-
-
-# @group: 香港警察｜官方新聞來源
-site:police.gov.hk (騙案 OR 網絡安全 OR 科技罪案 OR 詐騙 OR 拘捕)
-site:police.gov.hk (cybercrime OR cybersecurity OR scam OR fraud)
-site:info.gov.hk 警方
-site:info.gov.hk 警務處
-site:adcc.gov.hk (騙案 OR 詐騙 OR 防騙)
-site:adcc.gov.hk (scam OR fraud OR deception)
-
-
-# @group: 香港｜官方網安／金融風險來源
-site:hkcert.org (釣魚 OR 漏洞 OR 網絡安全 OR 惡意軟件)
-site:hkcert.org (phishing OR vulnerability OR malware OR advisory)
-site:pcpd.org.hk (資料外洩 OR 私隱 OR 調查 OR 起底)
-site:hkma.gov.hk (騙案 OR 假冒 OR 詐騙 OR 網絡安全)
-site:hkma.gov.hk (fraud OR scam OR phishing OR cybersecurity)
-site:sfc.hk (詐騙 OR 騙案 OR 可疑 OR 虛擬資產)
-site:sfc.hk (fraud OR scam OR suspicious OR cybersecurity)
-site:ofca.gov.hk (詐騙 OR 騙案 OR 短訊 OR 電話卡)
-site:infosec.gov.hk (security OR vulnerability OR incident)
-
-
-# @group: 廣泛監察｜補充風險詞
-香港 (偽造 OR 盜用 OR 冒認 OR 騎劫 OR 欺詐)
-香港 (黑客 OR 入侵 OR 外洩 OR 外泄 OR 癱瘓)
-香港 (可疑連結 OR 可疑網址 OR 可疑交易)
-香港 (惡意軟件 OR 惡意程式 OR 惡意連結)
-香港 (犯罪得益 OR 贓款 OR 洗錢 OR 傀儡戶口)
-香港 (WhatsApp OR Telegram OR Facebook OR Instagram OR APP) (騙案 OR 騎劫 OR 盜用 OR 外洩)
-香港 (網絡 OR 電腦 OR 系統 OR 平台) (入侵 OR 攻擊 OR 漏洞 OR 外洩)
-香港 (銀行 OR 支付 OR 交易 OR 帳戶) (騙案 OR 盜用 OR 異常 OR 詐騙)
-
-# END OF KEYWORD LIST
+"釣魚網站" OR "網絡釣魚" OR "網路釣魚" OR "钓鱼网站" OR "假網站" OR "偽冒網站" OR "假冒網站" OR "欺詐網站" OR "詐騙網站" OR "仿冒網站" OR "假登入頁面"
+"可疑網址" OR "可疑連結" OR "惡意網址" OR "惡意連結" OR "釣魚連結" OR "欺詐連結" OR "惡意域名" OR "可疑域名" OR "網域仿冒" OR "域名仿冒"
+phishing OR "phishing website" OR "phishing campaign" OR "phishing kit" OR "credential phishing" OR "spear phishing" OR "phishing-as-a-service" OR "malicious domain"
+"QR Code詐騙" OR "二維碼詐騙" OR "二維碼釣魚" OR quishing OR "QR code phishing" OR "QR code scam"
+"詐騙廣告" OR "假投資廣告" OR "假名人廣告" OR "惡意廣告" OR "釣魚廣告" OR malvertising OR "SEO poisoning" OR "search engine poisoning" OR typosquatting OR "lookalike domain"
+
+# @group: 網騙｜投資／情緣／求職／防騙
+"投資騙案" OR "投資詐騙" OR "網上投資騙案" OR "假投資平台" OR "假交易平台" OR "股票騙案" OR "外匯騙案" OR "龐氏騙局" OR "investment scam" OR "Ponzi scheme"
+"情緣騙案" OR "網上情緣騙案" OR "交友騙案" OR "愛情騙局" OR "殺豬盤" OR "杀猪盘" OR "romance scam" OR "pig butchering scam"
+"求職騙案" OR "招聘騙案" OR "刷單騙案" OR "刷單詐騙" OR "刷单诈骗" OR "搶單騙案" OR "任務騙案" OR "兼職騙案" OR "貸款騙案" OR "job scam" OR "task scam" OR "loan scam"
+"騙案" OR "詐騙" OR "诈骗" OR "網騙" OR "騙局" OR "騙徒" OR "受騙" OR "防騙" OR "反詐" OR "反詐騙" OR "防詐騙" OR "新型騙案"
+"詐騙集團" OR "跨境詐騙" OR "跨國詐騙" OR "詐騙園區" OR "電詐園區" OR "電信詐騙" OR "online scam" OR "online fraud" OR "scam syndicate" OR "fraud syndicate"
+"偽基站" OR "假基站" OR "偽冒流動通訊基站" OR "貓池" OR "猫池" OR GOIP OR "SMS blaster" OR "fake base station" OR "rogue base station" OR "SIM farm" OR "SIM box fraud"
+"SIM卡騎劫" OR "SIM卡劫持" OR "SIM卡交換" OR "SIM swap" OR "SIM swapping" OR "SMS spoofing" OR "sender ID spoofing" OR "telecom fraud"
+("電話卡" OR "SIM卡" OR "實名登記" OR "短訊發送人") (詐騙 OR 盜用 OR 偽冒 OR 洗錢 OR 騎劫)
+
+# @group: 支付／交易／虛擬資產風險
+("支付寶" OR "微信支付" OR "八達通" OR "轉數快" OR "電子錢包" OR "流動支付" OR "電子支付") (騙案 OR 詐騙 OR 盜用 OR 假冒 OR 漏洞 OR 外洩)
+(Alipay OR AlipayHK OR "WeChat Pay" OR PayMe OR "Apple Pay" OR "Google Pay" OR PayPal OR FPS) (scam OR fraud OR phishing OR theft OR breach)
+"可疑交易" OR "異常交易" OR "未授權交易" OR "未經授權交易" OR "不明扣款" OR "未經授權付款" OR "unauthorized transaction" OR "unauthorised transaction" OR "suspicious transaction"
+"信用卡盜用" OR "信用卡盜刷" OR "信用卡騙案" OR "銀行卡盜用" OR "扣賬卡盜用" OR "存款失竊" OR "credit card fraud" OR "card skimming" OR "card-not-present fraud"
+("網上銀行" OR "銀行系統" OR "支付平台" OR "支付系統" OR "儲值支付工具") (入侵 OR 攻擊 OR 騙案 OR 盜用 OR 外洩 OR 癱瘓 OR 漏洞)
+"payment fraud" OR "mobile payment fraud" OR "digital wallet fraud" OR "online banking fraud" OR "payment gateway breach" OR "bank account takeover" OR "Faster Payment System fraud"
+"洗錢" OR "清洗黑錢" OR "傀儡戶口" OR "傀儡帳戶" OR "人頭帳戶" OR "人頭戶口" OR "犯罪得益" OR "贓款" OR "凍結騙款" OR "money laundering" OR "money mule" OR "stooge account"
+("銀行戶口" OR "銀行帳戶" OR "地下錢莊" OR "地下銀行") (洗錢 OR 詐騙 OR 凍結 OR 非法匯款)
+("虛擬資產" OR "虛擬貨幣" OR "加密貨幣" OR "比特幣" OR "以太幣" OR "穩定幣" OR USDT OR USDC OR "交易所") (騙案 OR 詐騙 OR 洗錢 OR 失竊 OR 入侵 OR 漏洞)
+(Bitcoin OR Ethereum OR cryptocurrency OR Binance OR Coinbase OR OKX OR Bybit OR HashKey OR OSL) (scam OR fraud OR hack OR theft OR breach OR laundering)
+"加密錢包盜用" OR "虛擬貨幣錢包失竊" OR "智能合約漏洞" OR "跨鏈橋攻擊" OR "crypto scam" OR "crypto exchange hack" OR "wallet drainer" OR "rug pull" OR "DeFi exploit"
+"區塊鏈鑑證" OR "區塊鏈分析" OR "鏈上追蹤" OR "虛擬資產追蹤" OR "混幣器" OR "blockchain forensics" OR "crypto tracing" OR "on-chain investigation" OR "crypto money laundering"
+
+# @group: 網安｜伺服器／系統入侵／漏洞
+"伺服器入侵" OR "伺服器被入侵" OR "服務器被入侵" OR "系統入侵" OR "電腦系統入侵" OR "網絡入侵" OR "黑客入侵" OR "未授權存取" OR "未經授權存取"
+"網攻" OR "網絡攻擊" OR "網路攻擊" OR "网络攻击" OR "黑客攻擊" OR "駭客攻擊" OR "網站被入侵" OR "網站篡改" OR cyberattack OR "cyber attack"
+"server intrusion" OR "server breach" OR "system intrusion" OR "network intrusion" OR "unauthorized access" OR "website defacement" OR "database breach"
+"修補漏洞" OR "漏洞修補" OR "安全修補" OR "修補程式" OR "安全漏洞" OR "系統漏洞" OR "軟件漏洞" OR "零日漏洞" OR "零時差漏洞" OR "零天漏洞" OR CVE
+"漏洞利用" OR "重大漏洞" OR "高危漏洞" OR "遠端程式碼執行" OR "權限提升" OR "驗證繞過" OR "沙盒逃逸" OR "沙盒突破" OR "sandbox escape"
+"zero-day" OR "critical vulnerability" OR "security vulnerability" OR "actively exploited vulnerability" OR "known exploited vulnerability" OR "security patch" OR "remote code execution"
+"憑證外洩" OR "憑證被盜" OR "登入憑證" OR "密碼外洩" OR "帳密外洩" OR "撞庫攻擊" OR "密碼噴灑" OR "API密鑰外洩" OR "MFA繞過"
+"credential theft" OR "credential stuffing" OR "credential compromise" OR "password spraying" OR "session hijacking" OR "cookie theft" OR "MFA bypass" OR "API key leak"
+
+# @group: 網安｜防護／網安中心／私隱
+(VPN OR "防火牆" OR "路由器" OR "網絡設備" OR "網絡閘道") (漏洞 OR 攻擊 OR 入侵 OR 外洩 OR 外泄 OR 感染)
+"VPN vulnerability" OR "firewall vulnerability" OR "router compromise" OR "VPN exploit" OR "firewall exploit" OR "edge device compromise"
+(Fortinet OR FortiGate OR Cisco OR "Palo Alto Networks" OR Ivanti OR SonicWall OR Citrix) (vulnerability OR exploit OR breach)
+"網安中心" OR "網絡安全中心" OR "網絡保安中心" OR "網絡安全營運中心" OR "安全營運中心" OR "安全運營中心" OR "security operations center" OR "security operations centre"
+"網安" OR "網絡安全" OR "網絡保安" OR "資訊保安" OR "網路安全" OR "資訊安全" OR "网络安全" OR cybersecurity OR infosec
+"資料外洩" OR "數據外洩" OR "私隱外洩" OR "資料外泄" OR "數據外泄" OR "資料洩漏" OR "數據泄露" OR "数据泄露" OR "個資外洩" OR "個人資料外洩"
+("個人資料" OR "個資" OR "客戶資料" OR "會員資料" OR "病人資料" OR "身份證資料") (外洩 OR 外泄 OR 洩漏 OR 被盜 OR 盜用 OR 販賣)
+"data breach" OR "data leak" OR "data theft" OR "data exfiltration" OR "personal data breach" OR "privacy breach" OR "stolen database" OR doxxing OR "起底"
+"網絡威脅情報" OR "網絡安全預警" OR "網絡安全演習" OR "網絡事故應變" OR "cyber threat intelligence" OR "threat hunting" OR "cyber resilience" OR "cybersecurity advisory"
+
+# @group: 網安｜惡意軟件／DDoS／癱瘓
+"病毒檔案" OR "惡意檔案" OR "感染檔案" OR "惡意軟件" OR "惡意程式" OR "惡意代碼" OR "恶意软件" OR "木馬病毒" OR "間諜軟件" OR "散播病毒" OR "散播惡意軟件"
+malware OR spyware OR infostealer OR botnet OR "Trojan malware" OR "banking trojan" OR "malicious file" OR "malware campaign" OR "information stealer" OR "fileless malware"
+"勒索軟件" OR "勒索病毒" OR "勒索软件" OR "勒索攻擊" OR "資料勒索" OR "數據勒索" OR "雙重勒索" OR ransomware OR "data extortion" OR "ransomware attack"
+DDoS OR "DDoS攻擊" OR "分散式阻斷服務" OR "分散式拒絕服務" OR "阻斷服務攻擊" OR "拒絕服務攻擊" OR "denial of service attack" OR "殭屍網絡" OR "殭屍網路"
+"網站癱瘓" OR "系統癱瘓" OR "網絡癱瘓" OR "平台癱瘓" OR "網絡服務中斷" OR "大規模斷線" OR "network outage" OR "major outage" OR "service outage"
+
+# @group: 網安｜供應鏈／雲端／關鍵基建／鑑證
+"供應鏈攻擊" OR "軟件供應鏈攻擊" OR "第三方供應商入侵" OR "惡意套件" OR "software supply chain attack" OR "third-party breach" OR "malicious package" OR "dependency compromise"
+"雲端入侵" OR "雲端資料外洩" OR "容器逃逸" OR "API漏洞" OR "API攻擊" OR "API濫用" OR "cloud breach" OR "cloud misconfiguration" OR "container escape" OR "API vulnerability"
+"DNS劫持" OR "DNS污染" OR "域名劫持" OR "網域劫持" OR "路由劫持" OR "DNS hijacking" OR "DNS tunneling" OR "domain hijacking" OR "subdomain takeover" OR "BGP hijacking"
+"關鍵基礎設施" OR "關鍵基建" OR "重要電腦系統" OR "工業控制系統" OR "工控安全" OR "critical infrastructure cybersecurity" OR "industrial cyberattack" OR "OT security" OR "ICS security"
+("政府網站" OR "醫療系統" OR "交通系統" OR "電力系統" OR "電訊網絡" OR "電腦系統") (網攻 OR 入侵 OR 外洩 OR 癱瘓)
+"數碼鑑證" OR "數碼鑒證" OR "數位鑑識" OR "電腦鑑證" OR "電子證據" OR "digital forensics" OR DFIR OR "incident response" OR "breach investigation"
+"進階持續性威脅" OR "高級持續性威脅" OR "國家級網絡攻擊" OR "網絡間諜" OR "advanced persistent threat" OR "state-sponsored hackers" OR "cyber espionage"
+
+# @group: 平台／社交媒體／AI 安全風險
+("社交媒體" OR "社交平台" OR "即時通訊" OR WhatsApp OR Telegram OR facebook OR instagram OR threads) (騙案 OR 詐騙 OR 假冒 OR 騎劫 OR 盜用 OR 外洩 OR 癱瘓)
+(WhatsApp OR Telegram OR Facebook OR Instagram OR "Meta Threads" OR "Signal Messenger" OR Discord OR TikTok) (scam OR fraud OR phishing OR hijacking OR breach OR outage)
+(微信 OR 小紅書 OR 抖音 OR YouTube OR LinkedIn OR Reddit) (騙案 OR 詐騙 OR 騎劫 OR 盜用 OR 外洩)
+"AI詐騙" OR "AI騙案" OR "AI換臉" OR "AI變聲" OR "深度偽造" OR "深偽技術" OR "聲音克隆" OR "語音克隆" OR "假視像會議" OR "AI生成釣魚"
+"deepfake scam" OR "deepfake fraud" OR "voice cloning scam" OR "AI-generated phishing" OR "AI-powered phishing" OR "AI-enabled cybercrime"
+"提示詞注入" OR "提示注入" OR "指令注入" OR "模型越獄" OR "AI越獄" OR "模型投毒" OR "數據投毒" OR "AI代理安全" OR "智能體安全" OR "大型語言模型安全"
+"prompt injection" OR "LLM jailbreak" OR "LLM security" OR "model poisoning" OR "AI agent security" OR "agentic AI security" OR "agentic threat" OR "MCP vulnerability" OR "LLM data leakage"
+(OpenAI OR ChatGPT OR Anthropic OR "Google Gemini" OR DeepSeek OR Copilot) (outage OR breach OR vulnerability OR jailbreak OR compromise)
+(OpenAI OR ChatGPT OR Claude OR Gemini OR DeepSeek OR Grok OR Copilot) (癱瘓 OR 故障 OR 漏洞 OR 入侵 OR 外洩 OR 越獄 OR 網攻 OR 詐騙)
+("AI coding agent" OR "AI code assistant" OR "Model Context Protocol") (vulnerability OR compromise OR "prompt injection" OR breach)
+(Google OR Gmail OR YouTube OR Microsoft OR AWS OR Azure OR Cloudflare) (outage OR downtime OR breach OR vulnerability)
+
+# @group: 網罪／平台非法內容
+"科技罪案" OR "網絡罪案" OR "網絡犯罪" OR "電腦罪案" OR "网络犯罪" OR "不誠實取用電腦" OR "非法入侵電腦" OR cybercrime OR "technology crime" OR "computer crime"
+"暗網" OR "黑暗網絡" OR "暗網市場" OR "暗網犯罪" OR "資料販賣" OR "帳戶販賣" OR "dark web marketplace" OR "cybercrime marketplace" OR "crime-as-a-service" OR "initial access broker"
+"網絡勒索" OR "網上勒索" OR "網絡恐嚇" OR "裸聊勒索" OR "私密影像勒索" OR "援交騙案" OR "網絡欺凌" OR sextortion OR "online extortion" OR "online blackmail"
+"兒童性虐待材料" OR "兒童性剝削" OR "兒童色情罪案" OR "非法發布私密影像" OR "child sexual abuse material" OR "online sexual exploitation"
+("社交平台" OR "即時通訊平台" OR Telegram OR WhatsApp OR Discord) (非法內容 OR 淫褻 OR 恐怖活動 OR 極端主義 OR 洗錢 OR 網絡犯罪)
+
+# @group: 香港警察相關
+# 維持舊分組名稱，以兼容既有網站與預設分類開關。
+"香港警察" OR "香港警方" OR "香港警務處" OR "警務處" OR "香港警隊" OR "港警" OR "香港警員" OR "Hong Kong Police" OR "Hong Kong Police Force" OR HKPF
+香港 (警方 OR 警察 OR 警隊 OR 警署 OR 警區 OR 報警 OR 報案 OR 執法人員)
+"警務處處長" OR "警務處副處長" OR "警務處助理處長" OR "總警司" OR "高級警司" OR "總督察" OR "香港輔助警察隊"
+"警察機動部隊" OR "衝鋒隊" OR "重案組" OR "刑事情報科" OR "商業罪案調查科" OR "毒品調查科" OR "有組織罪案及三合會調查科" OR "警方國安處" OR "國家安全處"
+"網絡安全及科技罪案調查科" OR "網罪科" OR CSTCB OR "Cyber Security and Technology Crime Bureau" OR "科技罪案調查"
+"反詐騙協調中心" OR "防騙視伏器" OR "防騙視伏App" OR Scameter OR "防騙易18222" OR "Anti-Deception Coordination Centre" OR "Anti-Deception Alliance"
+"警務科技" OR "智慧警政" OR "智慧警務" OR "警務數碼化" OR "電子報案" OR "網上報案" OR "smart policing" OR "digital policing"
+"國際刑警組織" OR "國際刑警" OR INTERPOL OR "歐洲刑警組織" OR Europol OR "國際科技罪案" OR "跨境反詐騙"
+
+# @group: 廣泛監察補充詞
+HKCERT OR "香港電腦保安事故協調中心" OR "私隱專員公署" OR "個人資料私隱專員公署" OR "數字政策辦公室" OR "保護關鍵基礎設施電腦系統條例"
+("金管局" OR "證監會" OR HKMA OR "香港銀行公會" OR "投委會" OR OFCA OR "通訊事務管理局") (騙案 OR 詐騙 OR 網安 OR 外洩 OR 洗錢 OR 假冒 OR 警告)
+("香港政府" OR "醫管局" OR "入境處" OR "稅務局" OR "香港郵政" OR "水務署" OR "運輸署" OR "智方便") (假冒 OR 騙案 OR 入侵 OR 網攻 OR 外洩)
+"可疑投資平台" OR "無牌虛擬資產交易平台" OR "可疑虛擬資產交易平台" OR "網絡安全法例" OR "網絡安全監管" OR "香港網絡安全"
+(CISA OR Mandiant OR CrowdStrike OR ESET OR Sophos OR "Trend Micro" OR "Unit 42") (cyberattack OR malware OR ransomware OR vulnerability OR breach)
+# END
