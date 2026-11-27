@@ -34,7 +34,7 @@ Alipay (scam OR fraud OR phishing OR hijack OR "suspicious transaction" OR secur
 "流動支付" (騙案 OR 詐騙 OR 盜用 OR 可疑交易 OR 安全漏洞)
 "電子支付" (騙案 OR 詐騙 OR 盜用 OR 可疑交易 OR 安全漏洞)
 "可疑交易" OR "異常交易" OR "未授權交易" OR "未經授權交易"
-"交易所" (入侵 OR 攻擊 OR 騙案 OR 詐騙 OR 盜用 OR 癱瘓 OR 外洩)
+"交易所" (入侵 OR 攻擊 OR 騙案 OR 詐騙 OR 盜用 OR 癱瘓 OR 外洩 OR 外泄)
 "比特幣" (騙案 OR 詐騙 OR 盜用 OR 交易所 OR 洗錢 OR 可疑交易)
 Bitcoin (scam OR fraud OR theft OR exchange OR hack OR "suspicious transaction")
 "加密貨幣" OR "虛擬資產" OR "虛擬貨幣" OR cryptocurrency
@@ -43,24 +43,26 @@ Bitcoin (scam OR fraud OR theft OR exchange OR hack OR "suspicious transaction")
 # 系統、伺服器、憑證與漏洞攻擊
 "伺服器入侵" OR "伺服器被入侵" OR "server intrusion" OR "server breach"
 "系統入侵" OR "電腦系統入侵" OR "網絡入侵" OR "黑客入侵" OR "未授權存取"
-"電腦系統" (入侵 OR 漏洞 OR 攻擊 OR 癱瘓 OR 外洩 OR 惡意軟件)
+"電腦系統" (入侵 OR 漏洞 OR 攻擊 OR 癱瘓 OR 外洩 OR 外泄 OR 惡意軟件)
 "網攻" OR "網絡攻擊" OR "網路攻擊" OR cyberattack OR "cyber attack"
 "修補漏洞" OR "漏洞修補" OR "安全修補" OR "修補程式" OR "security patch"
 "安全漏洞" OR "系統漏洞" OR "軟件漏洞" OR "零日漏洞" OR vulnerability OR CVE
-"憑證" (外洩 OR 被盜 OR 盜用 OR 偽造 OR 入侵 OR 安全)
+"憑證" (外洩 OR 外泄 OR 被盜 OR 盜用 OR 偽造 OR 入侵 OR 安全)
 credential (theft OR leak OR stolen OR compromise OR stuffing)
 "沙盒" (逃逸 OR 突破 OR 漏洞 OR 安全) OR "sandbox escape" OR "sandbox breakout"
 "越獄" (AI OR 模型 OR 系統 OR 手機 OR 安全 OR 漏洞) OR jailbreak
 
 # @group: 網安｜防護／網安中心／私隱
 # VPN、防火牆、SOC、個人資料及防禦措施
-VPN (漏洞 OR 外洩 OR 攻擊 OR 入侵 OR 惡意 OR 風險)
+VPN (漏洞 OR 外洩 OR 外泄 OR 攻擊 OR 入侵 OR 惡意 OR 風險)
 "防火牆" (漏洞 OR 攻擊 OR 入侵 OR 繞過 OR 設定錯誤) OR firewall
 "網安中心" OR "網絡安全中心" OR "網絡保安中心" OR "網絡安全運營中心"
 "安全營運中心" OR SOC OR "security operations center" OR "security operations centre"
-"個人資料" (外洩 OR 盜用 OR 洩漏 OR 被盜 OR 私隱 OR 安全)
+"個人資料" (外洩 OR 外泄 OR 盜用 OR 洩漏 OR 被盜 OR 私隱 OR 安全)
 "個資" (外洩 OR 盜用 OR 洩漏 OR 被盜 OR 私隱 OR 安全)
-"資料外洩" OR "數據外洩" OR "私隱外洩" OR "data breach" OR "data leak"
+"資料外洩" OR "數據外洩" OR "私隱外洩"
+"data breach" OR "data leak" OR "databreach" OR "dataleak"
+"資料外泄" OR "數據外泄" OR "私隱外泄"
 "網絡安全" OR "網絡保安" OR "資訊保安" OR cybersecurity OR infosec
 
 # @group: 網安｜惡意軟件／DDoS／癱瘓
@@ -83,8 +85,8 @@ Threads (scam OR fraud OR phishing OR hijack OR malware OR outage OR security)
 "instagram" (騙案 OR 詐騙 OR 假冒 OR 盜用 OR 騎劫 OR 癱瘓)
 "threads" (騙案 OR 詐騙 OR 假冒 OR 盜用 OR 騎劫 OR 癱瘓)
 OpenAI (outage OR security OR breach OR vulnerability OR jailbreak OR attack)
-OpenAI (癱瘓 OR 故障 OR 漏洞 OR 入侵 OR 外洩 OR 越獄 OR 網攻)
-(ChatGPT OR Claude OR Gemini OR DeepSeek) (漏洞 OR 外洩 OR 攻擊 OR 越獄 OR 私隱 OR 癱瘓)
+OpenAI (癱瘓 OR 故障 OR 漏洞 OR 入侵 OR 外洩 OR 外泄 OR 越獄 OR 網攻)
+(ChatGPT OR Claude OR Gemini OR DeepSeek) (漏洞 OR 外洩 OR 外泄 OR 攻擊 OR 越獄 OR 私隱 OR 癱瘓)
 
 # @group: 網罪／平台非法內容
 # 科技罪案、平台非法內容及惡意散播
