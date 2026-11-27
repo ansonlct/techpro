@@ -1,6 +1,6 @@
-# TechPro Keyword Registry V3.1 — VERSION 1 兼容版
+# TechPro Keyword Registry V3.2 — VERSION 1 兼容版
 # 2026-11-28 HKT
-# V3.1：所有「外洩」查詢同步保留／新增「外泄」異體字搜尋。
+# V3.2：保留外洩／外泄配對；增補未授權查閱、資料外泄短查詢及敏感資料事故。
 # UTF-8；每行一條 Google News 查詢；# 為註解；# @group: 為顯示分組。
 # 現有 Parser 上限 100 條／每條 240 字元。程式自行附加 site:，此處不可再加 site:。
 # 本版本整合 keyword.txt (V2.0) 及原 keywords1.txt；保留既有 UI 分組相容性。
@@ -67,6 +67,9 @@ phishing OR "phishing website" OR "phishing campaign" OR "phishing kit" OR "cred
 "credential theft" OR "credential stuffing" OR "credential compromise" OR "password spraying" OR "session hijacking" OR "cookie theft" OR "MFA bypass" OR "API key leak"
 
 # @group: 網安｜防護／網安中心／私隱
+"資料外洩" OR "資料外泄" OR "資料泄露" OR "資料洩露" OR "數據外洩" OR "數據外泄"
+"未經授權查閱" OR "未獲授權查閱" OR "未經授權的查閱" OR "未獲授權的查閱" OR "未經授權第三方查閱" OR "未獲授權的活動" OR "未經授權的活動" OR "未獲授權存取" OR "未經授權接達" OR "未經授權訪問"
+("保單" OR "會員號碼" OR "身份證號碼" OR "身分證號碼" OR "健康資料" OR "索償資料" OR "客戶資訊" OR "手機App" OR "手機應用程式") (外洩 OR 外泄 OR 洩漏 OR 泄漏 OR 泄露 OR 洩露 OR "未經授權" OR "未獲授權" OR 被竊)
 (VPN OR "防火牆" OR "路由器" OR "網絡設備" OR "網絡閘道") (漏洞 OR 攻擊 OR 入侵 OR 外洩 OR 外泄 OR 感染)
 "VPN vulnerability" OR "firewall vulnerability" OR "router compromise" OR "VPN exploit" OR "firewall exploit" OR "edge device compromise"
 (Fortinet OR FortiGate OR Cisco OR "Palo Alto Networks" OR Ivanti OR SonicWall OR Citrix) (vulnerability OR exploit OR breach)
