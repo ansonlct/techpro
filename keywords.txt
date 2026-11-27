@@ -42,7 +42,7 @@ Bitcoin (scam OR fraud OR theft OR exchange OR hack OR "suspicious transaction")
 # @group: 網安｜伺服器／系統入侵／漏洞
 # 系統、伺服器、憑證與漏洞攻擊
 "伺服器入侵" OR "伺服器被入侵" OR "server intrusion" OR "server breach"
-"系統入侵" OR "電腦系統入侵" OR "網絡入侵" OR "黑客入侵" OR "未授權存取"
+"系統入侵" OR "電腦系統入侵" OR "網絡入侵" OR "黑客入侵" OR "未授權存取" OR "未經授權"
 "電腦系統" (入侵 OR 漏洞 OR 攻擊 OR 癱瘓 OR 外洩 OR 外泄 OR 惡意軟件)
 "網攻" OR "網絡攻擊" OR "網路攻擊" OR cyberattack OR "cyber attack"
 "修補漏洞" OR "漏洞修補" OR "安全修補" OR "修補程式" OR "security patch"
@@ -63,7 +63,7 @@ VPN (漏洞 OR 外洩 OR 外泄 OR 攻擊 OR 入侵 OR 惡意 OR 風險)
 "資料外洩" OR "數據外洩" OR "私隱外洩"
 "data breach" OR "data leak" OR "databreach" OR "dataleak"
 "資料外泄" OR "數據外泄" OR "私隱外泄"
-"網絡安全" OR "網絡保安" OR "資訊保安" OR cybersecurity OR infosec
+"網安" OR "網絡安全" OR "網絡保安" OR "資訊保安" OR cybersecurity OR infosec
 
 # @group: 網安｜惡意軟件／DDoS／癱瘓
 # 病毒、惡意檔案、阻斷服務及系統不可用
